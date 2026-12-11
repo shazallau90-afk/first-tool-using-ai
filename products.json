@@ -1,0 +1,7 @@
+[
+  {"name": "Wireless Mouse", "price": 2499, "currency": "PKR", "in_stock": true},
+  {"name": "Mechanical Keyboard", "price": 8999, "currency": "PKR", "in_stock": true},
+  {"name": "USB-C Hub", "price": 4500, "currency": "PKR", "in_stock": false},
+  {"name": "Laptop Stand", "price": 3200, "currency": "PKR", "in_stock": true},
+  {"name": "Noise Cancelling Headphones", "price": 15999, "currency": "PKR", "in_stock": true}
+]
